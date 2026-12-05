@@ -54,7 +54,13 @@ export const CONFIG = {
 
         // 没有任何本地照片时的兜底示例图（来自 Unsplash）
         fallbackImages: [
-            './images/photo-01.jpg',
+    './images/photo-01.jpg',
+    './images/photo-02.jpg',
+    './images/photo-03.jpg',
+    './images/photo-04.jpg',
+    './images/photo-05.jpg',
+    './images/photo-06.jpg',
+    './images/photo-07.jpg',
         ],
     },
 
